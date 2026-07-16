@@ -1,0 +1,3 @@
+hello.txt
+Hello Git!
+This is my first repoistory 
