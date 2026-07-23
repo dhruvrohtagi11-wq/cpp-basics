@@ -1,3 +1,4 @@
 hello.txt
-Hello Git!
+Hello World
 This is my first repoistory 
+Today is my third day 
