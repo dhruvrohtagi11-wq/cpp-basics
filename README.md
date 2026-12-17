@@ -232,8 +232,6 @@ I believe in learning by doing rather than only studying theory.
 
 I will continue adding new projects, solving DSA problems, and improving my programming skills step by step.
 
-One of my long-term goals is to build my own working drone using the programming and electronics skills I develop along this journey.
-
 ---
 
 ### Thank You for Visiting My Repository! ❤️
